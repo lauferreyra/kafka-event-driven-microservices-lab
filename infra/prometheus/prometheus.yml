@@ -1,0 +1,25 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: 'order-api'
+    static_configs:
+      - targets: ['order-api:3000']
+  - job_name: 'stock-service'
+    static_configs:
+      - targets: ['stock-service:3001']
+  - job_name: 'payment-service'
+    static_configs:
+      - targets: ['payment-service:3002']
+  - job_name: 'shipping-service'
+    static_configs:
+      - targets: ['shipping-service:3003']
+  - job_name: 'notification-service'
+    static_configs:
+      - targets: ['notification-service:3004']
+  - job_name: 'analytics-service'
+    static_configs:
+      - targets: ['analytics-service:3005']
+  - job_name: 'retry-relay'
+    static_configs:
+      - targets: ['retry-relay:3006']
